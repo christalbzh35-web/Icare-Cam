@@ -1,0 +1,1 @@
+New name: Icare Cam, with a new Icarus-and-lens icon. Camera battery level, Wi-Fi signal strength, and a spoken early-warning alarm before the signal is lost (also for low camera battery). Alerts can be tuned or turned off in Settings.

@@ -1,0 +1,1 @@
+Nouveau nom : Icare Cam, avec une nouvelle icône Icare et objectif. Niveau de batterie de la caméra, puissance du signal WiFi et alarme vocale avant la perte du signal (et si la batterie de la caméra est faible). Alertes réglables ou désactivables dans les Réglages.

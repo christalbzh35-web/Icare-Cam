@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" width="220" alt="Logo Icare Cam"></p>
+
 # Icare Cam
 
 **FR** · [English below](#english)
